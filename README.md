@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi , I'm Vidit Choudhary
 
-<!--
-**vidit25bce10749-ship-it/vidit25bce10749-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am currently pursuing **B.Tech in Computer Science (Core)** at **VIT Bhopal University** (2025–2029).
 
-Here are some ideas to get you started:
+I am a curious and motivated learner who is passionate about exploring technology and building meaningful solutions. I enjoy understanding how things work and continuously improving my problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I aim to learn:**
+I aspire to develop strong foundations in **Artificial Intelligence, Machine Learning, and Software Development**, and apply these skills to real-world challenges.
+
+**Current Focus:**
+
+* Learning programming fundamentals
+* Building problem-solving skills through Data Structures & Algorithms
+* Getting comfortable with Git and GitHub
